@@ -361,7 +361,7 @@
     "jotai": "^1.1.2",
     "lodash": "^4.17.20",
     "memoize-one": "^5.2.1",
-    "minimist": "^1.2.5",
+    "minimist": "^1.2.6",
     "monaco-editor": "^0.32.1",
     "monaco-editor-auto-typings": "^0.1.1",
     "monaco-editor-webpack-plugin": "^7.0.1",
